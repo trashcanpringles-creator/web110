@@ -1,0 +1,151 @@
+<!--Elizabeth Hamman 12/5/26-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link href="stylesheet.css" rel="stylesheet">
+    <style>
+            label{
+                display: block;
+                margin-bottom: 5px;
+                font-weight: bold;
+                color:#325842;
+                }
+
+            form{
+                padding: 1rem;
+                font-size: large;
+                }
+
+            input, select {
+                padding: 10px;
+                border: 2px solid #84d1a4;
+                border-radius: 2px;
+                margin-bottom:30px;
+                }
+
+            input[type="radio"] {
+                margin: 0;
+                }
+
+            .radio-option {
+                display: flex;
+                align-items: center;
+                gap:10px;
+                }
+
+            button {
+                background-color: #84d1a4;
+                color: #325842;
+                padding: 12px;
+                margin-top: 20px;
+                border-radius: 6px;
+                cursor: pointer;
+                width:300px;
+                }
+
+            footer {
+                text-align:center;
+                margin-top: 20px;
+                padding-top: 15px;
+                }
+            input:user-valid,
+            select:user-valid {
+                background-color: #84d1a4;
+                border-color: #325842;
+                font-weight: bold;
+            }
+
+            input:user-invalid,
+            select:user-invalid {
+                background-color: #f18383;
+                border-color: #e70000;
+                font-style: italic;
+            }
+
+            input[type=text]:focus,
+            input[type=date]:focus,
+            input[type=email]:focus,
+            select:focus {
+                background-color: #84d1a4;
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Metal Gear Solid</h1>
+        <h2>Contact Page</h2>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="main.html">Main Page</a>
+            </li>
+            <li>
+                <a href="characters.html">Characters</a>
+            </li>
+            <li>
+                <a href="games.html">Games</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="box">
+            <img src="codec.png" alt="Codec from Metal Gear" />
+            <form>
+                <div>
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" name="fname" required>
+                </div>
+                <div>
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lname" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label>What is Contact Concerning</label>
+                        <div class="radio-option">
+                            <input type="radio" id="contactSite" name="contactReason" value="Site" required>
+                            <label for="contactSite">Site Issue</label>
+                            <input type="radio" id="contactInfo" name="contactReason" value="Info" required>
+                            <label for="contactInfo">Information Issue</label>
+                            <input type="radio" id="contactOther" name="contactReason" value="Other" required>
+                            <label for="contactOther">Other</label>
+                        </div>
+                </div>
+                <div>
+                    <label>Check All That Apply</label>
+                    <form action="/action_page.php">
+                        <input type="checkbox" id="18+" name="18+" value="18+">
+                        <label for="18+"> 18+</label>
+                        <input type="checkbox" id="-18" name="-18" value="-18">
+                        <label for="-18"> Younger Than 18</label> 
+                        <input type="checkbox" id="USA" name="USA" value="USA">
+                        <label for="USA"> Live Within the USA</label>
+                        <input type="checkbox" id="Other" name="Other" value="Other">
+                        <label for="Other"> Live Outside of the USA</label>
+                    </form>
+                </div>
+
+                <label for="day">Day of Contact</label>
+                <input type="date" id="day" name="day" required><br>
+
+                <button type= "submit"> Submit   </button>
+                <button type= "reset"> Reset   </button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Page By Elizabeth Hamman</p>
+        <p>Metal Gear By Konami and Kojima Productions</p>
+    </footer>
+</body>
+</html>
